@@ -1,0 +1,11 @@
+Piezas detectadas:
+Arches: 0 PNG
+Ceiling: 3 PNG
+Decorations: 7 PNG
+Floor: 4 PNG
+Foliage: 0 PNG
+Fossils: 3 PNG
+Props: 14 PNG
+Walls: 3 PNG
+
+Total: 34 PNG
