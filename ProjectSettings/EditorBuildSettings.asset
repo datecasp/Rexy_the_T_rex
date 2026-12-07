@@ -44,6 +44,30 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level2_Chunk_Isla1.unity
     guid: edf76333b59e0df418966be774a54b83
+  - enabled: 1
+    path: Assets/Scenes/Level3_Bootstrap.unity
+    guid: 37d308c3edfa1b440b4bc7becb19c47a
+  - enabled: 1
+    path: Assets/Scenes/Level3_Chunk_cueva1.unity
+    guid: 7fd5510592be23d45b55bedd8abc3b25
+  - enabled: 1
+    path: Assets/Scenes/Level3_Chunk_cueva2.unity
+    guid: fdfcbee70897b9a4599f6aee19a18621
+  - enabled: 1
+    path: Assets/Scenes/Level3_Chunk_cueva3.unity
+    guid: de6168486d4bb87488d4b61955cb7c13
+  - enabled: 1
+    path: Assets/Scenes/Level4_Bootstrap.unity
+    guid: e32250e36ddbc534799cf97e24e0aade
+  - enabled: 1
+    path: Assets/Scenes/Level4_Chunk_isla1.unity
+    guid: 0dc7c091f3c39ef498880e1f5be254f7
+  - enabled: 1
+    path: Assets/Scenes/Level4_Chunk_isla2.unity
+    guid: 5293d7c3ca9c3d341b68d5519b90aef6
+  - enabled: 1
+    path: Assets/Scenes/GameComplete.unity
+    guid: 3d3ea51e5c29ef54d9ec6645741493e6
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

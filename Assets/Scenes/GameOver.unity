@@ -253,14 +253,14 @@ RectTransform:
   m_GameObject: {fileID: 253777981}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.7125, y: 1.125, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 153830786}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -157, y: -394}
+  m_AnchoredPosition: {x: -81, y: -349}
   m_SizeDelta: {x: 203.2, y: 177.1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &253777983
@@ -276,9 +276,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenMenuController
   action: 1
-  gameSceneName: Level1_Bootstrap
-  mainMenuSceneName: MainMenu
-  informationSceneName: Info
 --- !u!114 &253777984
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -402,14 +399,14 @@ RectTransform:
   m_GameObject: {fileID: 305782724}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.5875, y: 1.15, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 153830786}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 246, y: -392}
+  m_AnchoredPosition: {x: 441, y: -358}
   m_SizeDelta: {x: 203.2, y: 177.1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &305782726
@@ -425,9 +422,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenMenuController
   action: 2
-  gameSceneName: Level1_Bootstrap
-  mainMenuSceneName: MainMenu
-  informationSceneName: Info
 --- !u!114 &305782727
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -533,6 +527,7 @@ GameObject:
   - component: {fileID: 662440845}
   - component: {fileID: 662440844}
   - component: {fileID: 662440843}
+  - component: {fileID: 662440846}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: Untagged
@@ -614,6 +609,50 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &662440846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 662440842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &693175264
 GameObject:
   m_ObjectHideFlags: 0
@@ -665,9 +704,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenMenuController
   action: 1
-  gameSceneName: Level1_Bootstrap
-  mainMenuSceneName: MainMenu
-  informationSceneName: Info
 --- !u!114 &693175267
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -688,7 +724,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1536585796971641417, guid: 2ec05cf92efdf4d41b0c801b2cfc1269, type: 3}
+  m_Sprite: {fileID: -71984506540798381, guid: bdfd717ba53bf814b85d64809043bb41, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

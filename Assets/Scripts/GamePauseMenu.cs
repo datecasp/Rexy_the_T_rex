@@ -7,6 +7,16 @@ public class GamePauseMenu : MonoBehaviour
 {
     [SerializeField] private string mainMenuSceneName = "MainMenu";
 
+    private Sprite pauseSprite;
+    private Rect continueButtonRect = new Rect(0.27f, 0.56f, 0.46f, 0.10f);
+    private Rect restartButtonRect = new Rect(0.27f, 0.43f, 0.46f, 0.10f);
+    private Rect mainMenuButtonRect = new Rect(0.27f, 0.30f, 0.46f, 0.10f);
+    private Rect quitButtonRect = new Rect(0.27f, 0.17f, 0.46f, 0.10f);
+
+    private Rect[] pauseButtonRects;
+    private UnityEngine.Events.UnityAction[] pauseButtonActions;
+    private string[] pauseButtonNames;
+
     private GameObject pausePanel;
     private bool isPaused;
 
@@ -17,7 +27,35 @@ public class GamePauseMenu : MonoBehaviour
 
     private void Start()
     {
+        EnsurePauseSprite();
         CreateInterface();
+    }
+
+    private void EnsurePauseSprite()
+    {
+        if (pauseSprite != null)
+            return;
+
+        Sprite[] sprites = Resources.LoadAll<Sprite>("GamePause");
+        if (sprites != null && sprites.Length > 0)
+        {
+            pauseSprite = sprites[0];
+        }
+        else
+        {
+            Texture2D texture = Resources.Load<Texture2D>("GamePause");
+            if (texture != null)
+                pauseSprite = Sprite.Create(
+                    texture,
+                    new Rect(0f, 0f, texture.width, texture.height),
+                    new Vector2(0.5f, 0.5f),
+                    100f);
+        }
+
+        if (pauseSprite == null)
+            Debug.LogError("No se pudo cargar Assets/Resources/GamePause.png como sprite de pausa.");
+        else
+            Debug.Log("Sprite de pausa cargado: " + pauseSprite.name);
     }
 
     private void OnDestroy()
@@ -45,6 +83,8 @@ public class GamePauseMenu : MonoBehaviour
     private void CreateInterface()
     {
         Canvas canvas = FindOrCreateCanvas();
+        canvas.overrideSorting = true;
+        canvas.sortingOrder = 10000;
 
         if (FindFirstObjectByType<EventSystem>() == null)
         {
@@ -139,41 +179,142 @@ public class GamePauseMenu : MonoBehaviour
         overlayRect.offsetMax = Vector2.zero;
 
         Image overlayImage = overlay.AddComponent<Image>();
-        overlayImage.color = new Color(0.02f, 0.035f, 0.07f, 0.92f);
+        overlayImage.sprite = pauseSprite;
+        overlayImage.preserveAspect = false;
+        overlayImage.enabled = pauseSprite != null;
+        overlayImage.raycastTarget = false;
+        overlayImage.color = Color.white;
 
-        GameObject card = new GameObject("PauseCard");
-        card.transform.SetParent(overlay.transform, false);
+        pauseButtonRects = new[]
+        {
+            continueButtonRect,
+            restartButtonRect,
+            mainMenuButtonRect,
+            quitButtonRect
+        };
+        pauseButtonNames = new[]
+        {
+            "CONTINUAR",
+            "REINICIAR NIVEL",
+            "VOLVER AL MENÚ",
+            "CERRAR APP"
+        };
+        pauseButtonActions = new UnityEngine.Events.UnityAction[]
+        {
+            Resume,
+            RestartLevel,
+            LoadMainMenu,
+            CloseApplication
+        };
 
-        RectTransform cardRect = card.AddComponent<RectTransform>();
-        cardRect.anchorMin = new Vector2(0.5f, 0.5f);
-        cardRect.anchorMax = new Vector2(0.5f, 0.5f);
-        cardRect.pivot = new Vector2(0.5f, 0.5f);
-        cardRect.anchoredPosition = Vector2.zero;
-        cardRect.sizeDelta = Application.isMobilePlatform
-            ? new Vector2(760f, 980f)
-            : new Vector2(620f, 700f);
-
-        Image cardImage = card.AddComponent<Image>();
-        cardImage.color = new Color(0.07f, 0.10f, 0.16f, 1f);
-        Outline cardOutline = card.AddComponent<Outline>();
-        cardOutline.effectColor = new Color(0.30f, 0.66f, 0.92f, 0.75f);
-        cardOutline.effectDistance = new Vector2(3f, -3f);
-
-        CreateTitle(card.transform, "PAUSA");
-
-        float buttonWidth = Application.isMobilePlatform ? 620f : 500f;
-        float buttonHeight = Application.isMobilePlatform ? 120f : 92f;
-
-        CreateCenteredButton(card.transform, "CONTINUAR", 55f, buttonWidth, buttonHeight,
-            new Color(0.16f, 0.55f, 0.36f, 1f), Resume);
-        CreateCenteredButton(card.transform, "REINICIAR NIVEL", -75f, buttonWidth, buttonHeight,
-            new Color(0.20f, 0.36f, 0.58f, 1f), RestartLevel);
-        CreateCenteredButton(card.transform, "VOLVER AL MENÚ", -205f, buttonWidth, buttonHeight,
-            new Color(0.24f, 0.26f, 0.40f, 1f), LoadMainMenu);
-        CreateCenteredButton(card.transform, "CERRAR APP", -335f, buttonWidth, buttonHeight,
-            new Color(0.62f, 0.19f, 0.22f, 1f), CloseApplication);
+        for (int i = 0; i < pauseButtonRects.Length; i++)
+            CreateNormalizedButton(overlay.transform, pauseButtonNames[i], pauseButtonRects[i], pauseButtonActions[i]);
 
         return overlay;
+    }
+
+    private Button CreateNormalizedButton(
+        Transform parent,
+        string buttonName,
+        Rect normalizedRect,
+        UnityEngine.Events.UnityAction action)
+    {
+        GameObject buttonObject = new GameObject(buttonName);
+        buttonObject.transform.SetParent(parent, false);
+
+        RectTransform rect = buttonObject.AddComponent<RectTransform>();
+        rect.anchorMin = new Vector2(normalizedRect.xMin, normalizedRect.yMin);
+        rect.anchorMax = new Vector2(normalizedRect.xMax, normalizedRect.yMax);
+        rect.offsetMin = Vector2.zero;
+        rect.offsetMax = Vector2.zero;
+
+        Image image = buttonObject.AddComponent<Image>();
+        image.color = new Color(1f, 1f, 1f, 0f);
+        image.raycastTarget = true;
+
+        Button button = buttonObject.AddComponent<Button>();
+        button.onClick.AddListener(action);
+        return button;
+    }
+
+    /* Pause layout configuration */
+    public void SetPauseLayout(
+        Sprite sprite,
+        Rect continueRect,
+        Rect restartRect,
+        Rect mainMenuRect,
+        Rect quitRect)
+    {
+        pauseSprite = sprite;
+        continueButtonRect = continueRect;
+        restartButtonRect = restartRect;
+        mainMenuButtonRect = mainMenuRect;
+        quitButtonRect = quitRect;
+
+        if (pausePanel != null)
+        {
+            Image image = pausePanel.GetComponent<Image>();
+            if (image != null)
+            {
+                image.sprite = pauseSprite;
+                image.enabled = pauseSprite != null;
+            }
+
+            for (int i = pausePanel.transform.childCount - 1; i >= 0; i--)
+                Destroy(pausePanel.transform.GetChild(i).gameObject);
+
+            pauseButtonRects = new[]
+            {
+                continueButtonRect,
+                restartButtonRect,
+                mainMenuButtonRect,
+                quitButtonRect
+            };
+            pauseButtonNames = new[]
+            {
+                "CONTINUAR",
+                "REINICIAR NIVEL",
+                "VOLVER AL MENÚ",
+                "CERRAR APP"
+            };
+            pauseButtonActions = new UnityEngine.Events.UnityAction[]
+            {
+                Resume,
+                RestartLevel,
+                LoadMainMenu,
+                CloseApplication
+            };
+
+            for (int i = 0; i < pauseButtonRects.Length; i++)
+                CreateNormalizedButton(pausePanel.transform, pauseButtonNames[i], pauseButtonRects[i], pauseButtonActions[i]);
+        }
+    }
+
+    private Button CreateInvisibleButton(
+        Transform parent,
+        string buttonName,
+        float y,
+        float width,
+        float height,
+        UnityEngine.Events.UnityAction action)
+    {
+        GameObject buttonObject = new GameObject(buttonName);
+        buttonObject.transform.SetParent(parent, false);
+
+        RectTransform rect = buttonObject.AddComponent<RectTransform>();
+        rect.anchorMin = new Vector2(0.5f, 0.5f);
+        rect.anchorMax = new Vector2(0.5f, 0.5f);
+        rect.pivot = new Vector2(0.5f, 0.5f);
+        rect.anchoredPosition = new Vector2(0f, y);
+        rect.sizeDelta = new Vector2(width, height);
+
+        Image image = buttonObject.AddComponent<Image>();
+        image.color = new Color(1f, 1f, 1f, 0f);
+        image.raycastTarget = true;
+
+        Button button = buttonObject.AddComponent<Button>();
+        button.onClick.AddListener(action);
+        return button;
     }
 
     private void CreateTitle(Transform parent, string title)

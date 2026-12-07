@@ -1,0 +1,249 @@
+[
+  {
+    "file": "Sprites/VerticalWalls/CaveWall_Vertical_01.png",
+    "source_bbox": [
+      15,
+      16,
+      158,
+      358
+    ],
+    "canvas": [
+      178,
+      378
+    ]
+  },
+  {
+    "file": "Sprites/VerticalWalls/CaveWall_Vertical_02.png",
+    "source_bbox": [
+      208,
+      16,
+      166,
+      357
+    ],
+    "canvas": [
+      186,
+      377
+    ]
+  },
+  {
+    "file": "Sprites/VerticalWalls/CaveWall_Vertical_03.png",
+    "source_bbox": [
+      391,
+      16,
+      164,
+      356
+    ],
+    "canvas": [
+      184,
+      376
+    ]
+  },
+  {
+    "file": "Sprites/VerticalWalls/CaveWall_Vertical_04.png",
+    "source_bbox": [
+      578,
+      16,
+      157,
+      353
+    ],
+    "canvas": [
+      177,
+      373
+    ]
+  },
+  {
+    "file": "Sprites/VerticalWalls/CaveWall_Vertical_05.png",
+    "source_bbox": [
+      764,
+      16,
+      162,
+      354
+    ],
+    "canvas": [
+      182,
+      374
+    ]
+  },
+  {
+    "file": "Sprites/VerticalWalls/CaveWall_Vertical_06.png",
+    "source_bbox": [
+      951,
+      16,
+      152,
+      351
+    ],
+    "canvas": [
+      172,
+      371
+    ]
+  },
+  {
+    "file": "Sprites/VerticalWalls/CaveWall_Vertical_07.png",
+    "source_bbox": [
+      1138,
+      16,
+      155,
+      352
+    ],
+    "canvas": [
+      175,
+      372
+    ]
+  },
+  {
+    "file": "Sprites/VerticalWalls/CaveWall_Vertical_08.png",
+    "source_bbox": [
+      1325,
+      16,
+      161,
+      351
+    ],
+    "canvas": [
+      181,
+      371
+    ]
+  },
+  {
+    "file": "Sprites/CornerWalls/CaveWall_Side_01.png",
+    "source_bbox": [
+      14,
+      412,
+      129,
+      291
+    ],
+    "canvas": [
+      149,
+      311
+    ]
+  },
+  {
+    "file": "Sprites/CornerWalls/CaveWall_Side_02.png",
+    "source_bbox": [
+      148,
+      410,
+      216,
+      297
+    ],
+    "canvas": [
+      236,
+      317
+    ]
+  },
+  {
+    "file": "Sprites/CornerWalls/CaveWall_Side_03.png",
+    "source_bbox": [
+      414,
+      411,
+      258,
+      296
+    ],
+    "canvas": [
+      278,
+      316
+    ]
+  },
+  {
+    "file": "Sprites/CornerWalls/CaveWall_Side_04.png",
+    "source_bbox": [
+      723,
+      411,
+      211,
+      290
+    ],
+    "canvas": [
+      231,
+      310
+    ]
+  },
+  {
+    "file": "Sprites/CornerWalls/CaveWall_Side_05.png",
+    "source_bbox": [
+      978,
+      412,
+      131,
+      295
+    ],
+    "canvas": [
+      151,
+      315
+    ]
+  },
+  {
+    "file": "Sprites/CornerWalls/CaveWall_Side_06.png",
+    "source_bbox": [
+      1168,
+      412,
+      123,
+      295
+    ],
+    "canvas": [
+      143,
+      315
+    ]
+  },
+  {
+    "file": "Sprites/CornerWalls/CaveWall_Side_07.png",
+    "source_bbox": [
+      1360,
+      412,
+      144,
+      195
+    ],
+    "canvas": [
+      164,
+      215
+    ]
+  },
+  {
+    "file": "Sprites/Decorations/Cave_Decoration_01.png",
+    "source_bbox": [
+      1354,
+      613,
+      133,
+      97
+    ],
+    "canvas": [
+      153,
+      117
+    ]
+  },
+  {
+    "file": "Sprites/Entrances/Cave_EntranceExit_01.png",
+    "source_bbox": [
+      12,
+      719,
+      611,
+      282
+    ],
+    "canvas": [
+      631,
+      302
+    ]
+  },
+  {
+    "file": "Sprites/Entrances/Cave_EntranceExit_02.png",
+    "source_bbox": [
+      661,
+      727,
+      437,
+      272
+    ],
+    "canvas": [
+      457,
+      292
+    ]
+  },
+  {
+    "file": "Sprites/Entrances/Cave_EntranceExit_03.png",
+    "source_bbox": [
+      1119,
+      727,
+      398,
+      272
+    ],
+    "canvas": [
+      418,
+      292
+    ]
+  }
+]

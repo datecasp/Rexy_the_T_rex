@@ -136,12 +136,16 @@ TextureImporter:
         width: 1536
         height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
-      outline: []
+      outline:
+      - - {x: 761, y: 354}
+        - {x: 631, y: 321}
+        - {x: 631, y: 121}
+        - {x: 764, y: 122}
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0.217
       bones: []
       spriteID: 58496ac3c827fd8b0800000000000000
       internalID: -5125251904285797243
@@ -153,7 +157,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2390a38c31b460346a2897e41e33a9c8
     internalID: 0
     vertices: []
     indices: 
@@ -161,7 +165,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":2,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      - key: SpriteEditor.SliceOnImport
+        value: True
     nameFileIdTable:
       Original_Atlas_Reference_0: -5125251904285797243
   mipmapLimitGroupName: 

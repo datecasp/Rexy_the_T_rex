@@ -1,2 +1,16 @@
 fileFormatVersion: 2
 guid: b97370e69127c2747962a247114c29ab
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - scoreText: {instanceID: 0}
+  - livesText: {instanceID: 0}
+  - dinosaurSprite: {instanceID: 0}
+  - scoreDigitDisplay: {instanceID: 0}
+  - pauseSprite: {fileID: 4582400621003977293, guid: 30a71807d9e3c064199e70c1a732c18e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

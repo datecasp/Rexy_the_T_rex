@@ -1,0 +1,27 @@
+REXY THE TREX – KIT DE CHARCOS DE LAVA ANIMADOS (UNITY 2D)
+
+CONTENIDO
+- Sprites/: cuatro módulos base transparentes: Inicio, Intermedio A, Intermedio B y Final.
+- Animations/LavaBubbles/: 8 frames PNG transparentes de burbujeo (overlay) y spritesheet.
+- Scripts/LavaHazard2D.cs: trigger de peligro con UnityEvent configurable.
+- Editor/RexyLavaKitBuilder.cs: generador de animación, Animator Controller y prefabs.
+- Prefabs/: carpeta destino; los prefabs se generan desde Unity.
+
+INSTALACIÓN
+1. Copia la carpeta Rexy_Lava_Unity dentro de Assets/ del proyecto (debe quedar Assets/Rexy_Lava_Unity).
+2. Espera a que Unity importe todo. Selecciona los PNG de Animations/LavaBubbles y comprueba: Texture Type = Sprite (2D and UI), Sprite Mode = Single, Alpha Is Transparency = activado, Filter Mode = Bilinear o Point (según el look), Compression = None. Apply.
+3. En el menú superior de Unity elige: Rexy the Trex > Lava > Build animation and prefabs.
+4. Unity creará Animations/Generated/Lava_Bubbles_Loop.anim, Lava_Bubbles.controller y cuatro prefabs en Prefabs/.
+5. Arrastra los prefabs a la escena y construye el charco: Inicio -> Intermedio A/B (repite cuanto necesites) -> Final. Alinea sus bases; escala X de los módulos centrales para ajustar longitud si lo necesitas.
+
+ANIMACIÓN
+Cada prefab incluye un hijo Burbujas con SpriteRenderer + Animator. La animación es un bucle de 8 frames a 8 fps (1 segundo), con burbujas y ondas que aparecen/desaparecen sobre la superficie. Puedes cambiar la velocidad desde el clip o Animator.
+
+DAÑO / PLAYER
+El prefab incluye BoxCollider2D con Is Trigger, colocado inicialmente en la zona superior del charco, y LavaHazard2D. El componente no presupone cómo está programado tu player: en el Inspector, en LavaHazard2D > On Player Touch, pulsa + y arrastra el objeto del player para conectar su método público de daño o muerte. Por defecto filtra por tag Player; asigna ese tag al objeto raíz del personaje o desactiva Use Tag Filter. Repeat Damage Interval controla la frecuencia mientras permanece dentro.
+
+IMPORTANTE
+- Revisa el tamaño/offset del BoxCollider2D en cada prefab según la altura real de la lava y la escala de tu escena.
+- Para evitar que el player se quede enganchado, usa Is Trigger (no collider sólido).
+- Los cuatro módulos se diseñaron como piezas visuales para construir charcos. Comprueba visualmente los empalmes al colocarlos en tu escala/PPU; los módulos centrales deben repetirse entre inicio y final.
+- Los frames de burbujas son un overlay transparente, por lo que conservan el sprite base y sus ladrillos. El generador configura automáticamente los PNG como Sprite antes de crear el Animator.
