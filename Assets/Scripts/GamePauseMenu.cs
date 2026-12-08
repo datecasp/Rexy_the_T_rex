@@ -447,6 +447,7 @@ public class GamePauseMenu : MonoBehaviour
     public void RestartLevel()
     {
         Time.timeScale = 1f;
+        GameSession.PrepareLevelRestart();
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 

@@ -26,9 +26,94 @@ public class HUDManager : MonoBehaviour
 
     [SerializeField] private string gameOverSceneName = "GameOver";
 
-    private int score;
+    public int CurrentScore
+    {
+        get { return GameSession.Score; }
+    }
 
-    private static int lives = 3;
+    public int CurrentLives
+    {
+        get { return GameSession.Lives; }
+    }
+
+    public int CurrentLevel
+    {
+        get { return GameSession.Level; }
+    }
+
+    public static int MaximumScore
+    {
+        get { return HighScoreStore.MaximumScore(); }
+    }
+
+    public static bool IsHighScore(int score)
+    {
+        return HighScoreStore.EntersTopTen(score);
+    }
+
+    public static bool RegisterHighScore(string name, int level, int score)
+    {
+        if (GameSession.WasResultRegistered())
+            return false;
+
+        if (!HighScoreStore.AddEntry(name, level, score))
+            return false;
+
+        GameSession.RegisterFinalResult();
+        return true;
+    }
+
+    public static bool WasFinalResultRegistered()
+    {
+        return GameSession.WasResultRegistered();
+    }
+
+    public static void MarkFinalResultRegistered()
+    {
+        GameSession.RegisterFinalResult();
+    }
+
+    public static System.Collections.Generic.List<HighScoreEntry> LoadHighScores()
+    {
+        return HighScoreStore.Load();
+    }
+
+    public void ResetLives()
+    {
+        GameSession.ResetLives();
+        UpdateHUD();
+    }
+
+    public void AddScore(int amount)
+    {
+        GameSession.AddScore(amount);
+        UpdateHUD();
+    }
+
+    public bool LoseLife()
+    {
+        bool canRespawn = GameSession.LoseLife();
+        UpdateHUD();
+
+        if (!canRespawn)
+        {
+            Time.timeScale = 1f;
+            GameSession.PrepareFinalResult();
+            StartCoroutine(LoadGameOverWithFade());
+            Debug.Log("GameOver: vidas agotadas.");
+            return false;
+        }
+
+        Debug.Log("Vida perdida. Vidas restantes: " + GameSession.Lives);
+        return true;
+    }
+
+    public bool CanRespawn
+    {
+        get { return GameSession.Lives > 0; }
+    }
+
+    /* Legacy-compatible blocks are handled by GameSession. */
 
     private void OnValidate()
     {
@@ -70,7 +155,7 @@ public class HUDManager : MonoBehaviour
     private void Start()
     {
         Time.timeScale = 1f;
-        lives = 3;
+        GameSession.EnsureLivesForLevelStart();
         UpdateHUD();
     }
 
@@ -105,33 +190,6 @@ public class HUDManager : MonoBehaviour
                 return;
             }
         }
-    }
-
-    public void ResetLives()
-    {
-        lives = 3;
-        UpdateHUD();
-    }
-
-    public void AddScore(int amount)
-    {
-        score += amount;
-        UpdateHUD();
-    }
-
-    public bool LoseLife()
-    {
-        lives = Mathf.Max(0, lives - 1);
-        UpdateHUD();
-
-        if (lives == 0)
-        {
-            Time.timeScale = 1f;
-            StartCoroutine(LoadGameOverWithFade());
-            return false;
-        }
-
-        return true;
     }
 
     private System.Collections.IEnumerator LoadGameOverWithFade()
@@ -176,7 +234,7 @@ public class HUDManager : MonoBehaviour
 
     public bool HasLivesRemaining()
     {
-        return lives > 0;
+        return GameSession.Lives > 0;
     }
 
     private void FindLifeIcons()
@@ -273,21 +331,22 @@ public class HUDManager : MonoBehaviour
 
         FindScoreDigitDisplay();
         if (scoreDigitDisplay != null)
-            scoreDigitDisplay.SetScore(score);
+            scoreDigitDisplay.SetScore(GameSession.Score);
+
+        int lives = GameSession.Lives;
 
         if (livesText != null)
-        {
             livesText.text = "Vidas: " + lives;
-            livesText.enabled = false;
-        }
 
-        if (lifeIcons == null) return;
-
-        for (int i = 0; i < lifeIcons.Length; i++)
+        if (lifeIcons != null)
         {
-            if (lifeIcons[i] != null)
-                lifeIcons[i].enabled = i < lives;
+            for (int i = 0; i < lifeIcons.Length; i++)
+            {
+                if (lifeIcons[i] != null)
+                    lifeIcons[i].enabled = i < lives;
+            }
         }
+
     }
 
     public void QuitApplication()

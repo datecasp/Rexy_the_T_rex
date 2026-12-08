@@ -11,7 +11,8 @@ public class ScreenMenuController : MonoBehaviour
         NextLevel,
         MainMenu,
         QuitApplication,
-        Information
+        Information,
+        Records
     }
 
     [SerializeField] private ScreenAction action;
@@ -19,6 +20,8 @@ public class ScreenMenuController : MonoBehaviour
     private string mainMenuSceneName = "MainMenu";
     private string nextLevelSceneName = "NextLevel";
     private string informationSceneName = "Info";
+    private string recordsSceneName = "Records";
+    private string gameCompleteSceneName = "GameComplete";
 
     public const string CompletedLevelNumberKey = "Rexy2D.CompletedLevelNumber";
 
@@ -49,10 +52,12 @@ public class ScreenMenuController : MonoBehaviour
             case ScreenAction.StartGame:
                 PlayerPrefs.SetInt(CompletedLevelNumberKey, 0);
                 PlayerPrefs.Save();
+                GameSession.StartNewGame(1);
                 LoadScene(gameSceneName);
                 break;
 
             case ScreenAction.RetryGame:
+                GameSession.StartNewGame(1);
                 LoadScene(gameSceneName);
                 break;
 
@@ -71,6 +76,10 @@ public class ScreenMenuController : MonoBehaviour
             case ScreenAction.Information:
                 LoadScene(informationSceneName);
                 break;
+
+            case ScreenAction.Records:
+                LoadScene(recordsSceneName);
+                break;
         }
     }
 
@@ -85,6 +94,26 @@ public class ScreenMenuController : MonoBehaviour
 #endif
     }
 
+    public static string GetNextLevelSceneName()
+    {
+        int currentLevelNumber = PlayerPrefs.GetInt(CompletedLevelNumberKey, 0);
+
+        if (currentLevelNumber == 0)
+            currentLevelNumber = GetLevelNumber(SceneManager.GetActiveScene().name);
+
+        int nextLevelNumber = currentLevelNumber + 1;
+        string nextLevelSceneName = $"Level{nextLevelNumber}_Bootstrap";
+
+        if (IsSceneInBuildSettings(nextLevelSceneName))
+        {
+            GameSession.StartLevel(nextLevelNumber, true);
+            return nextLevelSceneName;
+        }
+
+        Debug.LogWarning("No more levels available. Returning to main menu.");
+        return "MainMenu";
+    }
+
     private string GetNextLevel()
     {
         int currentLevelNumber = PlayerPrefs.GetInt(CompletedLevelNumberKey, 0);
@@ -96,7 +125,10 @@ public class ScreenMenuController : MonoBehaviour
         nextLevelSceneName = $"Level{nextLevelNumber}_Bootstrap";
 
         if (IsSceneInBuildSettings(nextLevelSceneName))
+        {
+            GameSession.StartLevel(nextLevelNumber, true);
             return nextLevelSceneName;
+        }
 
         Debug.LogWarning("No more levels available. Returning to main menu.");
         return mainMenuSceneName;
@@ -143,7 +175,20 @@ public class ScreenMenuController : MonoBehaviour
     public void RestartLevel()
     {
         Time.timeScale = 1f;
+        GameSession.PrepareLevelRestart();
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    public void LoadRecords()
+    {
+        Time.timeScale = 1f;
+        LoadScene(recordsSceneName);
+    }
+
+    public void LoadGameComplete()
+    {
+        Time.timeScale = 1f;
+        LoadScene(gameCompleteSceneName);
     }
 
     public void LoadMainMenu()

@@ -40,7 +40,19 @@ public class LevelEndTrigger : MonoBehaviour
         {
             PlayerPrefs.SetInt(ScreenMenuController.CompletedLevelNumberKey, levelNumber);
             PlayerPrefs.Save();
+
+            if (levelClearSceneName != "GameComplete")
+                GameSession.StartLevel(levelNumber + 1, true);
+            else
+            {
+                GameSession.StartLevel(levelNumber, false);
+                GameSession.PrepareFinalResult();
+            }
         }
+
+        HUDManager hud = FindFirstObjectByType<HUDManager>();
+        if (hud != null)
+            GameSession.SetScore(hud.CurrentScore);
 
         SceneManager.LoadScene(levelClearSceneName);
     }

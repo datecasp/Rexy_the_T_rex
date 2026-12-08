@@ -150,12 +150,23 @@ public class TrexController : MonoBehaviour
         rb.simulated = false;
 
         HUDManager hud = FindFirstObjectByType<HUDManager>();
-        bool canRespawn = hud != null
-            ? hud.LoseLife()
-            : false;
+        bool canRespawn;
+
+        if (hud != null)
+        {
+            canRespawn = hud.LoseLife();
+        }
+        else
+        {
+            canRespawn = GameSession.LoseLife();
+        }
 
         if (canRespawn)
             Invoke(nameof(Respawn), respawnDelay);
+        else
+            enabled = false;
+
+        Debug.Log("Vidas restantes: " + GameSession.Lives);
     }
 
     private void Respawn()
