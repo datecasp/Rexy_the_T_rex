@@ -1539,6 +1539,31 @@ MonoBehaviour:
   lifeIcons: []
   dinosaurSprite: {fileID: 6219750613437473718, guid: 46670ad7882cf8541ac29fcae402a6ce, type: 3}
   scoreDigitDisplay: {fileID: 0}
+  pauseSprite: {fileID: 0}
+  continueButtonRect:
+    serializedVersion: 2
+    x: 0.27
+    y: 0.56
+    width: 0.46
+    height: 0.1
+  restartButtonRect:
+    serializedVersion: 2
+    x: 0.27
+    y: 0.43
+    width: 0.46
+    height: 0.1
+  mainMenuButtonRect:
+    serializedVersion: 2
+    x: 0.27
+    y: 0.3
+    width: 0.46
+    height: 0.1
+  quitButtonRect:
+    serializedVersion: 2
+    x: 0.27
+    y: 0.17
+    width: 0.46
+    height: 0.1
   gameOverSceneName: GameOver
 --- !u!1 &1486432166
 GameObject:
@@ -1590,9 +1615,9 @@ MonoBehaviour:
     rangeLoadMargin: 8
     rangeUnloadMargin: 18
   - sceneName: Level3_Chunk_cueva3
-    worldCenterX: 100
-    worldStartX: 140
-    worldEndX: 185
+    worldCenterX: 145
+    worldStartX: 100
+    worldEndX: 190
     useWorldRange: 1
     loadRadius: 50
     unloadRadius: 38
