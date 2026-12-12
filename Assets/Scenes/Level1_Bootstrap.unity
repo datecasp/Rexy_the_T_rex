@@ -1067,6 +1067,31 @@ MonoBehaviour:
   lifeIcons: []
   dinosaurSprite: {fileID: 6219750613437473718, guid: 46670ad7882cf8541ac29fcae402a6ce, type: 3}
   scoreDigitDisplay: {fileID: 0}
+  pauseSprite: {fileID: 21300000, guid: 30a71807d9e3c064199e70c1a732c18e, type: 3}
+  continueButtonRect:
+    serializedVersion: 2
+    x: 0.27
+    y: 0.56
+    width: 0.46
+    height: 0.1
+  restartButtonRect:
+    serializedVersion: 2
+    x: 0.27
+    y: 0.4
+    width: 0.46
+    height: 0.1
+  mainMenuButtonRect:
+    serializedVersion: 2
+    x: 0.27
+    y: 0.28
+    width: 0.46
+    height: 0.1
+  quitButtonRect:
+    serializedVersion: 2
+    x: 0.27
+    y: 0.1
+    width: 0.46
+    height: 0.1
   gameOverSceneName: GameOver
 --- !u!1 &1040903899
 GameObject:

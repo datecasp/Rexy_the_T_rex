@@ -137,25 +137,27 @@ public class DinosaurEnemyAI : MonoBehaviour
         Collider2D enemyCollider = GetComponent<Collider2D>();
         if (enemyCollider == null) return;
 
-        // Los colliders secundarios representan partes peligrosas, como la cola.
-        // Un impacto con ellos siempre mata al jugador, aunque el jugador esté encima.
-        if (collision.collider != enemyCollider)
-        {
-            DinosaurEnemyAI enemyOwner = collision.collider.GetComponentInParent<DinosaurEnemyAI>();
-            if (enemyOwner == this)
-            {
-                player.Die();
-                return;
-            }
-        }
+        Collider2D playerCollider = collision.collider;
 
         bool isFalling = playerBody.linearVelocity.y < -minimumFallSpeed;
 
-        bool isAboveEnemy = player.transform.position.y >=
-            enemyCollider.bounds.max.y - stompTopMargin;
+        bool hasContactOnUpperHalf = false;
+        for (int i = 0; i < collision.contactCount; i++)
+        {
+            ContactPoint2D contact = collision.GetContact(i);
+            if (contact.point.y >= enemyCollider.bounds.center.y - stompTopMargin)
+            {
+                hasContactOnUpperHalf = true;
+                break;
+            }
+        }
+
+        bool isAboveEnemy = hasContactOnUpperHalf
+            && playerCollider.bounds.min.y >= enemyCollider.bounds.center.y - stompTopMargin;
+
         bool isOverEnemyLength =
-            player.transform.position.x >= enemyCollider.bounds.min.x - stompHorizontalMargin
-            && player.transform.position.x <= enemyCollider.bounds.max.x + stompHorizontalMargin;
+            playerCollider.bounds.max.x >= enemyCollider.bounds.min.x - stompHorizontalMargin
+            && playerCollider.bounds.min.x <= enemyCollider.bounds.max.x + stompHorizontalMargin;
 
         if (isFalling && isAboveEnemy && isOverEnemyLength)
         {

@@ -15,15 +15,52 @@ public class HUDManager : MonoBehaviour
     [Header("Marcador con imágenes")]
     [SerializeField] private ScoreDigitDisplay scoreDigitDisplay;
 
+    [Header("Pantalla de pausa")]
+    [SerializeField] private Sprite pauseSprite;
+
+    [Header("Rectángulos normalizados: x/y inferiores y ancho/alto; rango 0 a 1")]
+    [SerializeField] private Rect continueButtonRect = new Rect(0.27f, 0.56f, 0.46f, 0.10f);
+    [SerializeField] private Rect restartButtonRect = new Rect(0.27f, 0.43f, 0.46f, 0.10f);
+    [SerializeField] private Rect mainMenuButtonRect = new Rect(0.27f, 0.30f, 0.46f, 0.10f);
+    [SerializeField] private Rect quitButtonRect = new Rect(0.27f, 0.17f, 0.46f, 0.10f);
+
     [SerializeField] private string gameOverSceneName = "GameOver";
 
     private int score;
+
     private static int lives = 3;
+
+    private void OnValidate()
+    {
+#if UNITY_EDITOR
+        if (!Application.isPlaying)
+            return;
+
+        GamePauseMenu pauseMenu = FindFirstObjectByType<GamePauseMenu>();
+        if (pauseMenu != null)
+        {
+            pauseMenu.SetPauseLayout(
+                pauseSprite,
+                continueButtonRect,
+                restartButtonRect,
+                mainMenuButtonRect,
+                quitButtonRect);
+        }
+#endif
+    }
 
     private void Awake()
     {
-        if (FindFirstObjectByType<GamePauseMenu>() == null)
-            gameObject.AddComponent<GamePauseMenu>();
+        GamePauseMenu pauseMenu = FindFirstObjectByType<GamePauseMenu>();
+        if (pauseMenu == null)
+            pauseMenu = gameObject.AddComponent<GamePauseMenu>();
+
+        pauseMenu.SetPauseLayout(
+            pauseSprite,
+            continueButtonRect,
+            restartButtonRect,
+            mainMenuButtonRect,
+            quitButtonRect);
 
         FindLifeIcons();
         FindScoreText();

@@ -1,0 +1,769 @@
+fileFormatVersion: 2
+guid: d76a0baf4c5d6b349b44c0517792a4f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7395283003384167036
+    second: LavaBubbles_Spritesheet_0
+  - first:
+      213: 443661870490756683
+    second: LavaBubbles_Spritesheet_1
+  - first:
+      213: -9132030534268982119
+    second: LavaBubbles_Spritesheet_2
+  - first:
+      213: 4963635104815065569
+    second: LavaBubbles_Spritesheet_3
+  - first:
+      213: 3142237459955147122
+    second: LavaBubbles_Spritesheet_4
+  - first:
+      213: -373421426912200674
+    second: LavaBubbles_Spritesheet_5
+  - first:
+      213: -6375359928989582735
+    second: LavaBubbles_Spritesheet_6
+  - first:
+      213: -2563847100549796172
+    second: LavaBubbles_Spritesheet_7
+  - first:
+      213: -6916601037391299124
+    second: LavaBubbles_Spritesheet_8
+  - first:
+      213: 7130340968917668381
+    second: LavaBubbles_Spritesheet_9
+  - first:
+      213: -5878106988693848711
+    second: LavaBubbles_Spritesheet_10
+  - first:
+      213: 6389577668037472993
+    second: LavaBubbles_Spritesheet_11
+  - first:
+      213: 4586888739260853070
+    second: LavaBubbles_Spritesheet_12
+  - first:
+      213: 4998165082324743464
+    second: LavaBubbles_Spritesheet_13
+  - first:
+      213: -6865502120907699603
+    second: LavaBubbles_Spritesheet_14
+  - first:
+      213: -5204983282080121772
+    second: LavaBubbles_Spritesheet_15
+  - first:
+      213: -442836267096021933
+    second: LavaBubbles_Spritesheet_16
+  - first:
+      213: 1175086966442400975
+    second: LavaBubbles_Spritesheet_17
+  - first:
+      213: -6203712192865776461
+    second: LavaBubbles_Spritesheet_18
+  - first:
+      213: -1568132345350906486
+    second: LavaBubbles_Spritesheet_19
+  - first:
+      213: -3046490558750294161
+    second: LavaBubbles_Spritesheet_20
+  - first:
+      213: 4034128981261281385
+    second: LavaBubbles_Spritesheet_21
+  - first:
+      213: -1423369397464654388
+    second: LavaBubbles_Spritesheet_22
+  - first:
+      213: 9103844722880913252
+    second: LavaBubbles_Spritesheet_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 168
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a723ea5b251a660800000000000000
+      internalID: 7395283003384167036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 173
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46acfede14382600800000000000000
+      internalID: 443661870490756683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 165
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c60e6dc92844180800000000000000
+      internalID: -9132030534268982119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 177
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9292154df52e440800000000000000
+      internalID: 4963635104815065569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 166
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2716d8052587b9b20800000000000000
+      internalID: 3142237459955147122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 169
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18f061d03751daf0800000000000000
+      internalID: -373421426912200674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 185
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17af0553ceb2687a0800000000000000
+      internalID: -6375359928989582735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 162
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be605955a26b6cd0800000000000000
+      internalID: -2563847100549796172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 176
+        width: 52
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd7131900c4300a0800000000000000
+      internalID: -6916601037391299124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 2373
+        y: 166
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1290c3455f04f260800000000000000
+      internalID: 7130340968917668381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 166
+        width: 60
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d792b56d4cc6ea0800000000000000
+      internalID: -5878106988693848711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 2811
+        y: 173
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2742029075ca850800000000000000
+      internalID: 6389577668037472993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 3274
+        y: 166
+        width: 62
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4be1e78107e7af30800000000000000
+      internalID: 4586888739260853070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 3458
+        y: 175
+        width: 54
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8253ab439ac0d5540800000000000000
+      internalID: 4998165082324743464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 3641
+        y: 162
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a0b9e2236d8b0a0800000000000000
+      internalID: -6865502120907699603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 4118
+        y: 185
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c74c9384f24c7b0800000000000000
+      internalID: -5204983282080121772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 4290
+        y: 165
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354e416e2cabad9f0800000000000000
+      internalID: -442836267096021933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 4563
+        y: 169
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc9dfebe5fbe4010800000000000000
+      internalID: 1175086966442400975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 4745
+        y: 177
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcc97711acf7e9a0800000000000000
+      internalID: -6203712192865776461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 174
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d1f82b0ffdc3ae0800000000000000
+      internalID: -1568132345350906486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 177
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f7b125af0b8b5d0800000000000000
+      internalID: -3046490558750294161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 3026
+        y: 174
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968ef2a4fea1cf730800000000000000
+      internalID: 4034128981261281385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 3937
+        y: 177
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd15f7031d2f3ce0800000000000000
+      internalID: -1423369397464654388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaBubbles_Spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 4948
+        y: 174
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f91ad8a8a575e70800000000000000
+      internalID: 9103844722880913252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LavaBubbles_Spritesheet_0: 7395283003384167036
+      LavaBubbles_Spritesheet_1: 443661870490756683
+      LavaBubbles_Spritesheet_10: -5878106988693848711
+      LavaBubbles_Spritesheet_11: 6389577668037472993
+      LavaBubbles_Spritesheet_12: 4586888739260853070
+      LavaBubbles_Spritesheet_13: 4998165082324743464
+      LavaBubbles_Spritesheet_14: -6865502120907699603
+      LavaBubbles_Spritesheet_15: -5204983282080121772
+      LavaBubbles_Spritesheet_16: -442836267096021933
+      LavaBubbles_Spritesheet_17: 1175086966442400975
+      LavaBubbles_Spritesheet_18: -6203712192865776461
+      LavaBubbles_Spritesheet_19: -1568132345350906486
+      LavaBubbles_Spritesheet_2: -9132030534268982119
+      LavaBubbles_Spritesheet_20: -3046490558750294161
+      LavaBubbles_Spritesheet_21: 4034128981261281385
+      LavaBubbles_Spritesheet_22: -1423369397464654388
+      LavaBubbles_Spritesheet_23: 9103844722880913252
+      LavaBubbles_Spritesheet_3: 4963635104815065569
+      LavaBubbles_Spritesheet_4: 3142237459955147122
+      LavaBubbles_Spritesheet_5: -373421426912200674
+      LavaBubbles_Spritesheet_6: -6375359928989582735
+      LavaBubbles_Spritesheet_7: -2563847100549796172
+      LavaBubbles_Spritesheet_8: -6916601037391299124
+      LavaBubbles_Spritesheet_9: 7130340968917668381
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

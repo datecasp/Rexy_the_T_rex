@@ -1,0 +1,49 @@
+REXY THE TREX – CUEVA NORMALIZADA PARA UNITY
+================================================
+
+Carpetas
+--------
+25px_bloque/
+  Cueva_Techo_25px.png
+  Cueva_Suelo_25px.png
+  Variante reducida: ancho nominal de bloque LEGO ≈ 25 píxeles.
+
+50px_bloque/
+  Cueva_Techo_50px.png
+  Cueva_Suelo_50px.png
+  Variante grande: ancho nominal de bloque LEGO ≈ 50 píxeles.
+
+Original/
+  PNGs recortados sin reescalar y atlas completo.
+
+Criterio de normalización
+-------------------------
+Se han separado las dos bandas estructurales, eliminado márgenes transparentes
+y escalado proporcionalmente. La anchura nominal del bloque repetido se ha
+tomado como aproximadamente 64 px en la imagen de origen; por ello las
+variantes se han escalado a 25 px y 50 px por bloque. Como el arte original
+tiene ladrillos decorativos de anchuras variables, la medida es nominal y no
+una cuadrícula rígida de cada ladrillo individual.
+
+Importación en Unity
+--------------------
+1. Copia la carpeta elegida dentro de Assets/Environment/Cueva.
+2. Selecciona los PNG: Texture Type = Sprite (2D and UI), Sprite Mode = Single.
+3. Filter Mode = Bilinear para suavidad (Point si quieres pixel-art duro).
+4. Compression = None para evitar artefactos en los bordes.
+5. Apply.
+
+Pixels Per Unit (PPU)
+---------------------
+El tamaño en unidades de Unity depende del PPU:
+- Con PPU = 100, un bloque de 25 px mide 0,25 unidades.
+- Con PPU = 100, un bloque de 50 px mide 0,50 unidades.
+- Si quieres que un bloque mida 1 unidad, usa PPU = 25 o PPU = 50,
+  respectivamente.
+
+IMPORTANTE
+----------
+La anchura nominal de bloque se ha estimado visualmente a partir de la imagen
+de origen. Si tienes un bloque de referencia exacto del tileset principal,
+puedo ajustar la escala a esa medida concreta. Los extremos no están
+garantizados como tileables automáticamente.

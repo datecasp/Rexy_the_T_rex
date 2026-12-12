@@ -1,0 +1,1731 @@
+fileFormatVersion: 2
+guid: d8e3ee19aa515354b9ca73b491551649
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6527532293059521186
+    second: Rexy_Jungle_Spritesheet_Normalizado_0
+  - first:
+      213: -8536391328112345004
+    second: Rexy_Jungle_Spritesheet_Normalizado_1
+  - first:
+      213: 7108065220422808911
+    second: Rexy_Jungle_Spritesheet_Normalizado_2
+  - first:
+      213: 6643676781553690556
+    second: Rexy_Jungle_Spritesheet_Normalizado_3
+  - first:
+      213: -7217881366896773510
+    second: Rexy_Jungle_Spritesheet_Normalizado_4
+  - first:
+      213: -4976421985188350015
+    second: Rexy_Jungle_Spritesheet_Normalizado_5
+  - first:
+      213: -4302700249651977293
+    second: Rexy_Jungle_Spritesheet_Normalizado_6
+  - first:
+      213: -1487817760676477567
+    second: Rexy_Jungle_Spritesheet_Normalizado_7
+  - first:
+      213: -5630144814587589450
+    second: Rexy_Jungle_Spritesheet_Normalizado_8
+  - first:
+      213: 3705087006460585933
+    second: Rexy_Jungle_Spritesheet_Normalizado_9
+  - first:
+      213: -5985726863417974574
+    second: Rexy_Jungle_Spritesheet_Normalizado_10
+  - first:
+      213: 3903441889080253072
+    second: Rexy_Jungle_Spritesheet_Normalizado_11
+  - first:
+      213: 3378766705875808928
+    second: Rexy_Jungle_Spritesheet_Normalizado_12
+  - first:
+      213: -8139423671867571010
+    second: Rexy_Jungle_Spritesheet_Normalizado_13
+  - first:
+      213: -8913320080593759474
+    second: Rexy_Jungle_Spritesheet_Normalizado_14
+  - first:
+      213: 3731110703672138284
+    second: Rexy_Jungle_Spritesheet_Normalizado_15
+  - first:
+      213: -5262313683389028338
+    second: Rexy_Jungle_Spritesheet_Normalizado_16
+  - first:
+      213: -3726855753936948892
+    second: Rexy_Jungle_Spritesheet_Normalizado_17
+  - first:
+      213: 1338424163395398374
+    second: Rexy_Jungle_Spritesheet_Normalizado_18
+  - first:
+      213: 4161185143533803919
+    second: Rexy_Jungle_Spritesheet_Normalizado_19
+  - first:
+      213: -765788888422789996
+    second: Rexy_Jungle_Spritesheet_Normalizado_20
+  - first:
+      213: 2780910074441315232
+    second: Rexy_Jungle_Spritesheet_Normalizado_21
+  - first:
+      213: 8025931759687280575
+    second: Rexy_Jungle_Spritesheet_Normalizado_22
+  - first:
+      213: 4652931927424184685
+    second: Rexy_Jungle_Spritesheet_Normalizado_23
+  - first:
+      213: 1053159957107234225
+    second: Rexy_Jungle_Spritesheet_Normalizado_24
+  - first:
+      213: -183641091736656697
+    second: Rexy_Jungle_Spritesheet_Normalizado_25
+  - first:
+      213: -1042584656916586612
+    second: Rexy_Jungle_Spritesheet_Normalizado_26
+  - first:
+      213: -870826308383619082
+    second: Rexy_Jungle_Spritesheet_Normalizado_27
+  - first:
+      213: 5206141542062215267
+    second: Rexy_Jungle_Spritesheet_Normalizado_28
+  - first:
+      213: -1272381270387933852
+    second: Rexy_Jungle_Spritesheet_Normalizado_29
+  - first:
+      213: -6836594038957539325
+    second: Rexy_Jungle_Spritesheet_Normalizado_30
+  - first:
+      213: 7616394006562994147
+    second: Rexy_Jungle_Spritesheet_Normalizado_31
+  - first:
+      213: -5372854338554795930
+    second: Rexy_Jungle_Spritesheet_Normalizado_32
+  - first:
+      213: 6155574400753838578
+    second: Rexy_Jungle_Spritesheet_Normalizado_33
+  - first:
+      213: -312723371239548618
+    second: Rexy_Jungle_Spritesheet_Normalizado_34
+  - first:
+      213: 8662247156651793767
+    second: Rexy_Jungle_Spritesheet_Normalizado_35
+  - first:
+      213: 9221855864374184048
+    second: Rexy_Jungle_Spritesheet_Normalizado_36
+  - first:
+      213: -4007735309606889383
+    second: Rexy_Jungle_Spritesheet_Normalizado_37
+  - first:
+      213: -6645314145285545234
+    second: Rexy_Jungle_Spritesheet_Normalizado_38
+  - first:
+      213: 6455638748380312055
+    second: Rexy_Jungle_Spritesheet_Normalizado_39
+  - first:
+      213: -1798079908727235055
+    second: Rexy_Jungle_Spritesheet_Normalizado_40
+  - first:
+      213: 2521582876244040501
+    second: Rexy_Jungle_Spritesheet_Normalizado_41
+  - first:
+      213: 7212849690665728781
+    second: Rexy_Jungle_Spritesheet_Normalizado_42
+  - first:
+      213: 5600059163229952927
+    second: Rexy_Jungle_Spritesheet_Normalizado_43
+  - first:
+      213: -8707331560221892257
+    second: Rexy_Jungle_Spritesheet_Normalizado_44
+  - first:
+      213: -3028871202480240369
+    second: Rexy_Jungle_Spritesheet_Normalizado_45
+  - first:
+      213: -3265376719730353481
+    second: Rexy_Jungle_Spritesheet_Normalizado_46
+  - first:
+      213: 6123870030615666230
+    second: Rexy_Jungle_Spritesheet_Normalizado_47
+  - first:
+      213: -4386773176207787144
+    second: Rexy_Jungle_Spritesheet_Normalizado_48
+  - first:
+      213: -7782469685996082602
+    second: Rexy_Jungle_Spritesheet_Normalizado_49
+  - first:
+      213: -66499190205583857
+    second: Rexy_Jungle_Spritesheet_Normalizado_50
+  - first:
+      213: 3341795168286684748
+    second: Rexy_Jungle_Spritesheet_Normalizado_51
+  - first:
+      213: -8031623839182393783
+    second: Rexy_Jungle_Spritesheet_Normalizado_52
+  - first:
+      213: 162186870989581001
+    second: Rexy_Jungle_Spritesheet_Normalizado_53
+  - first:
+      213: 799947946877512907
+    second: Rexy_Jungle_Spritesheet_Normalizado_54
+  - first:
+      213: -9215139335652726764
+    second: Rexy_Jungle_Spritesheet_Normalizado_55
+  - first:
+      213: -6563672481150375199
+    second: Rexy_Jungle_Spritesheet_Normalizado_56
+  - first:
+      213: 7807038738257161645
+    second: Rexy_Jungle_Spritesheet_Normalizado_57
+  - first:
+      213: 4820488621990612444
+    second: Rexy_Jungle_Spritesheet_Normalizado_58
+  - first:
+      213: -3669540047287323288
+    second: Rexy_Jungle_Spritesheet_Normalizado_59
+  - first:
+      213: 60579182499481380
+    second: Rexy_Jungle_Spritesheet_Normalizado_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1859
+        width: 1091
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55db4cb6fb8965a0800000000000000
+      internalID: -6527532293059521186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_1
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1624
+        width: 867
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45083289055a88980800000000000000
+      internalID: -8536391328112345004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_2
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1623
+        width: 615
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f453c9768abe4a260800000000000000
+      internalID: 7108065220422808911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_3
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1436
+        width: 591
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7a40745d4133c50800000000000000
+      internalID: 6643676781553690556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_4
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1383
+        width: 401
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76f437832fe4db90800000000000000
+      internalID: -7217881366896773510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_5
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 1496
+        width: 388
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c77768129230fab0800000000000000
+      internalID: -4976421985188350015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_6
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 1390
+        width: 387
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3628c6becb944c0800000000000000
+      internalID: -4302700249651977293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1146
+        width: 378
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1858c5421a53a5be0800000000000000
+      internalID: -1487817760676477567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_8
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1051
+        width: 351
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bccf74fe15bdd1b0800000000000000
+      internalID: -5630144814587589450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_9
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1051
+        width: 342
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7aff1800d1b6330800000000000000
+      internalID: 3705087006460585933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_10
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 1066
+        width: 335
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d06577a12d6eeca0800000000000000
+      internalID: -5985726863417974574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_11
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 1033
+        width: 99
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a120087bfcb2630800000000000000
+      internalID: 3903441889080253072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_12
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 1069
+        width: 245
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2f4a2ea6ac3ee20800000000000000
+      internalID: 3378766705875808928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 733
+        width: 206
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb48de18b45fa0f80800000000000000
+      internalID: -8139423671867571010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_14
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 748
+        width: 197
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e035ada8c968d4480800000000000000
+      internalID: -8913320080593759474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_15
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 809
+        width: 250
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a190eaa6197c330800000000000000
+      internalID: 3731110703672138284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_16
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 808
+        width: 247
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e086becf59188f6b0800000000000000
+      internalID: -5262313683389028338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_17
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 807
+        width: 240
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461b771007c874cc0800000000000000
+      internalID: -3726855753936948892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_18
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 793
+        width: 171
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea6bf17fa9039210800000000000000
+      internalID: 1338424163395398374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_19
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 793
+        width: 184
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8917f457df7fb930800000000000000
+      internalID: 4161185143533803919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_20
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 793
+        width: 170
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c4e94301f5f55f0800000000000000
+      internalID: -765788888422789996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_21
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 493
+        width: 120
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a331639af6c79620800000000000000
+      internalID: 2780910074441315232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_22
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 551
+        width: 210
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7afa78966d16f60800000000000000
+      internalID: 8025931759687280575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_23
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 562
+        width: 204
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61313a8fe8829040800000000000000
+      internalID: 4652931927424184685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_24
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 580
+        width: 200
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5da0fa6639d9e00800000000000000
+      internalID: 1053159957107234225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_25
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 593
+        width: 200
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c42fd86663937df0800000000000000
+      internalID: -183641091736656697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_26
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 610
+        width: 194
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fd63447cef781f0800000000000000
+      internalID: -1042584656916586612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_27
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 606
+        width: 193
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7cabb16143ae3f0800000000000000
+      internalID: -870826308383619082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_28
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 586
+        width: 192
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360d501362eef3840800000000000000
+      internalID: 5206141542062215267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_29
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 599
+        width: 191
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dbaa7d9f7975ee0800000000000000
+      internalID: -1272381270387933852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_30
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 327
+        width: 187
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300026281f98f11a0800000000000000
+      internalID: -6836594038957539325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_31
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 323
+        width: 184
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7f99edefdd2b960800000000000000
+      internalID: 7616394006562994147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_32
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 326
+        width: 179
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66866881279cf65b0800000000000000
+      internalID: -5372854338554795930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_33
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 374
+        width: 176
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9ab69cd4efc6550800000000000000
+      internalID: 6155574400753838578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_34
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 348
+        width: 176
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639dd4030cbf8abf0800000000000000
+      internalID: -312723371239548618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_35
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 357
+        width: 171
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d1ed8f4eb763870800000000000000
+      internalID: 8662247156651793767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_36
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 381
+        width: 164
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07840e59c0d9aff70800000000000000
+      internalID: 9221855864374184048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_37
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 331
+        width: 162
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958571548f9a168c0800000000000000
+      internalID: -4007735309606889383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_38
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 323
+        width: 153
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee260654ef917c3a0800000000000000
+      internalID: -6645314145285545234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_39
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 338
+        width: 148
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1b47bfc39079950800000000000000
+      internalID: 6455638748380312055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_40
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 186
+        width: 147
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11edb8289dfeb07e0800000000000000
+      internalID: -1798079908727235055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_41
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 201
+        width: 146
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bdb3a14467ef220800000000000000
+      internalID: 2521582876244040501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_42
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 161
+        width: 144
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0bba6e0490391460800000000000000
+      internalID: 7212849690665728781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_43
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 152
+        width: 135
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b1e79732867bd40800000000000000
+      internalID: 5600059163229952927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_44
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 181
+        width: 137
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f512d635418592780800000000000000
+      internalID: -8707331560221892257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_45
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 189
+        width: 133
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0941c160b947f5d0800000000000000
+      internalID: -3028871202480240369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_46
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 170
+        width: 100
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba54a29c2d0fa2d0800000000000000
+      internalID: -3265376719730353481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_47
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 174
+        width: 86
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ed181e85b5cf450800000000000000
+      internalID: 6123870030615666230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_48
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 195
+        width: 114
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b3ce1d90d0f13c0800000000000000
+      internalID: -4386773176207787144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_49
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 181
+        width: 97
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a25facd0d1ff390800000000000000
+      internalID: -7782469685996082602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_50
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 183
+        width: 76
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ee1fdb65fb31ff0800000000000000
+      internalID: -66499190205583857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_51
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 223
+        width: 109
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4638ddfff0706e20800000000000000
+      internalID: 3341795168286684748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_52
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 222
+        width: 102
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e69ffeba0f98090800000000000000
+      internalID: -8031623839182393783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_53
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 52
+        width: 102
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cae0909914304200800000000000000
+      internalID: 162186870989581001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_54
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 70
+        width: 100
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccef6c5b6cf91b00800000000000000
+      internalID: 799947946877512907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_55
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 31
+        width: 90
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418a0be199f3d1080800000000000000
+      internalID: -9215139335652726764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_56
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 37
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea660b77a629e4a0800000000000000
+      internalID: -6563672481150375199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_57
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 37
+        width: 82
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad28857e5c285c60800000000000000
+      internalID: 7807038738257161645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_58
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 38
+        width: 77
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd00959cd0d5e240800000000000000
+      internalID: 4820488621990612444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_59
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 40
+        width: 83
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8657e50e4cc231dc0800000000000000
+      internalID: -3669540047287323288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rexy_Jungle_Spritesheet_Normalizado_60
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 49
+        width: 74
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4274aad027837d000800000000000000
+      internalID: 60579182499481380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rexy_Jungle_Spritesheet_Normalizado_0: -6527532293059521186
+      Rexy_Jungle_Spritesheet_Normalizado_1: -8536391328112345004
+      Rexy_Jungle_Spritesheet_Normalizado_10: -5985726863417974574
+      Rexy_Jungle_Spritesheet_Normalizado_11: 3903441889080253072
+      Rexy_Jungle_Spritesheet_Normalizado_12: 3378766705875808928
+      Rexy_Jungle_Spritesheet_Normalizado_13: -8139423671867571010
+      Rexy_Jungle_Spritesheet_Normalizado_14: -8913320080593759474
+      Rexy_Jungle_Spritesheet_Normalizado_15: 3731110703672138284
+      Rexy_Jungle_Spritesheet_Normalizado_16: -5262313683389028338
+      Rexy_Jungle_Spritesheet_Normalizado_17: -3726855753936948892
+      Rexy_Jungle_Spritesheet_Normalizado_18: 1338424163395398374
+      Rexy_Jungle_Spritesheet_Normalizado_19: 4161185143533803919
+      Rexy_Jungle_Spritesheet_Normalizado_2: 7108065220422808911
+      Rexy_Jungle_Spritesheet_Normalizado_20: -765788888422789996
+      Rexy_Jungle_Spritesheet_Normalizado_21: 2780910074441315232
+      Rexy_Jungle_Spritesheet_Normalizado_22: 8025931759687280575
+      Rexy_Jungle_Spritesheet_Normalizado_23: 4652931927424184685
+      Rexy_Jungle_Spritesheet_Normalizado_24: 1053159957107234225
+      Rexy_Jungle_Spritesheet_Normalizado_25: -183641091736656697
+      Rexy_Jungle_Spritesheet_Normalizado_26: -1042584656916586612
+      Rexy_Jungle_Spritesheet_Normalizado_27: -870826308383619082
+      Rexy_Jungle_Spritesheet_Normalizado_28: 5206141542062215267
+      Rexy_Jungle_Spritesheet_Normalizado_29: -1272381270387933852
+      Rexy_Jungle_Spritesheet_Normalizado_3: 6643676781553690556
+      Rexy_Jungle_Spritesheet_Normalizado_30: -6836594038957539325
+      Rexy_Jungle_Spritesheet_Normalizado_31: 7616394006562994147
+      Rexy_Jungle_Spritesheet_Normalizado_32: -5372854338554795930
+      Rexy_Jungle_Spritesheet_Normalizado_33: 6155574400753838578
+      Rexy_Jungle_Spritesheet_Normalizado_34: -312723371239548618
+      Rexy_Jungle_Spritesheet_Normalizado_35: 8662247156651793767
+      Rexy_Jungle_Spritesheet_Normalizado_36: 9221855864374184048
+      Rexy_Jungle_Spritesheet_Normalizado_37: -4007735309606889383
+      Rexy_Jungle_Spritesheet_Normalizado_38: -6645314145285545234
+      Rexy_Jungle_Spritesheet_Normalizado_39: 6455638748380312055
+      Rexy_Jungle_Spritesheet_Normalizado_4: -7217881366896773510
+      Rexy_Jungle_Spritesheet_Normalizado_40: -1798079908727235055
+      Rexy_Jungle_Spritesheet_Normalizado_41: 2521582876244040501
+      Rexy_Jungle_Spritesheet_Normalizado_42: 7212849690665728781
+      Rexy_Jungle_Spritesheet_Normalizado_43: 5600059163229952927
+      Rexy_Jungle_Spritesheet_Normalizado_44: -8707331560221892257
+      Rexy_Jungle_Spritesheet_Normalizado_45: -3028871202480240369
+      Rexy_Jungle_Spritesheet_Normalizado_46: -3265376719730353481
+      Rexy_Jungle_Spritesheet_Normalizado_47: 6123870030615666230
+      Rexy_Jungle_Spritesheet_Normalizado_48: -4386773176207787144
+      Rexy_Jungle_Spritesheet_Normalizado_49: -7782469685996082602
+      Rexy_Jungle_Spritesheet_Normalizado_5: -4976421985188350015
+      Rexy_Jungle_Spritesheet_Normalizado_50: -66499190205583857
+      Rexy_Jungle_Spritesheet_Normalizado_51: 3341795168286684748
+      Rexy_Jungle_Spritesheet_Normalizado_52: -8031623839182393783
+      Rexy_Jungle_Spritesheet_Normalizado_53: 162186870989581001
+      Rexy_Jungle_Spritesheet_Normalizado_54: 799947946877512907
+      Rexy_Jungle_Spritesheet_Normalizado_55: -9215139335652726764
+      Rexy_Jungle_Spritesheet_Normalizado_56: -6563672481150375199
+      Rexy_Jungle_Spritesheet_Normalizado_57: 7807038738257161645
+      Rexy_Jungle_Spritesheet_Normalizado_58: 4820488621990612444
+      Rexy_Jungle_Spritesheet_Normalizado_59: -3669540047287323288
+      Rexy_Jungle_Spritesheet_Normalizado_6: -4302700249651977293
+      Rexy_Jungle_Spritesheet_Normalizado_60: 60579182499481380
+      Rexy_Jungle_Spritesheet_Normalizado_7: -1487817760676477567
+      Rexy_Jungle_Spritesheet_Normalizado_8: -5630144814587589450
+      Rexy_Jungle_Spritesheet_Normalizado_9: 3705087006460585933
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
