@@ -29,6 +29,13 @@ public static class CIBuild
 
         EditorUserBuildSettings.SwitchActiveBuildTarget(targetGroup, target);
 
+        if (target == BuildTarget.StandaloneWindows64)
+        {
+            PlayerSettings.SetScriptingBackend(
+                targetGroup,
+                ScriptingImplementation.Mono2x);
+        }
+
         ConfigureSigning();
 
         List<string> scenes = new List<string>();
