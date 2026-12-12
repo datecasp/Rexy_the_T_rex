@@ -1,167 +1,189 @@
-version: 2.1
+name: Build and deploy Rexy the T-Rex
 
-orbs:
-unity: game - ci / unity@1.1.0
+on:
+  push:
+    branches:
+      - main
+      - develop
+    tags:
+      - "v*"
+  workflow_dispatch:
 
-workflows:
-build - unity - project:
-    jobs:
-# Create the Unity activation license file
-# You only need this if you are using the Personal license
-# More info: https://game.ci/docs/circleci/activation#personal-license
--unity / create - activation - file:
-          name: "create-activation-file"
+permissions:
+  contents: read
 
-# Run tests in playmode for Linux, Windows and macOS
-# More info: https://game.ci/docs/circleci/test
-      - unity / test:
-          name: "test-linux"
-          step - name: "Check if the tests run and results are uploaded"
-          unity - license - var - name: "UNITY_ENCODED_LICENSE"
-          unity - username - var - name: "UNITY_USERNAME"
-          unity - password - var - name: "UNITY_PASSWORD"
-          executor:
-name: "unity/ubuntu"
-            target_platform: "linux-il2cpp"
-            editor_version: "2021.3.9f1"
-            resource_class: "medium"
-          project - path: "src"
-          test - platform: "playmode"
-          context: cpe - unity
-      - unity / test:
-          name: "test-windows"
-          step - name: "Check if the tests run and results are uploaded"
-          unity - license - var - name: "UNITY_ENCODED_LICENSE"
-          unity - username - var - name: "UNITY_USERNAME"
-          unity - password - var - name: "UNITY_PASSWORD"
-          executor:
-name: "unity/windows-2019"
-            size: "large"
-            editor_version: "2021.3.2f1"
-            target_platform: "windows-il2cpp"
-          project - path: "src"
-          test - platform: "playmode"
-          context: cpe - unity
-      - unity / test:
-          name: "test-osx"
-          step - name: "Check if the tests run and results are uploaded"
-          unity - license - var - name: "UNITY_ENCODED_LICENSE"
-          unity - username - var - name: "UNITY_USERNAME"
-          unity - password - var - name: "UNITY_PASSWORD"
-          executor:
-name: "unity/macos"
-            editor_version: "2021.3.9f1"
-            resource_class: "large"
-          project - path: "src"
-          test - platform: "playmode"
-          context: cpe - unity
+concurrency:
+  group: rexy-cicd-${{ github.ref }}
+  cancel-in-progress: true
 
-# Build for several platforms using IL2CPP for the scripting backend
-# More info: https://game.ci/docs/circleci/build  
-      - unity / build:
-          name: "build-linux64-il2cpp"
-          step - name: "Build StandaloneLinux64"
-          unity - license - var - name: "UNITY_ENCODED_LICENSE"
-          unity - username - var - name: "UNITY_USERNAME"
-          unity - password - var - name: "UNITY_PASSWORD"
-          executor:
-name: "unity/ubuntu"
-            target_platform: "linux-il2cpp"
-            editor_version: "2021.3.9f1"
-            resource_class: "large"
-          project - path: "src"
-          build - target: StandaloneLinux64
-          compress: true
-          context: cpe - unity
-      - unity / build:
-          name: "build-Windows64-il2cpp"
-          step - name: "Build StandaloneWindows64 il2cpp"
-          unity - license - var - name: "UNITY_ENCODED_LICENSE"
-          unity - username - var - name: "UNITY_USERNAME"
-          unity - password - var - name: "UNITY_PASSWORD"
-          executor:
-name: "unity/windows-2019"
-            size: "large"
-            editor_version: "2021.3.2f1"
-            target_platform: "windows-il2cpp"
-          project - path: "src"
-          build - target: StandaloneWindows64
-          compress: true
-          context: cpe - unity
-      - unity / build:
-          name: "build-osx-il2cpp"
-          step - name: "Build macOS IL2CPP"
-          unity - license - var - name: "UNITY_ENCODED_LICENSE"
-          unity - username - var - name: "UNITY_USERNAME"
-          unity - password - var - name: "UNITY_PASSWORD"
-          executor:
-name: "unity/macos"
-            editor_version: "2021.3.9f1"
-            resource_class: "large"
-          project - path: "src"
-          build - target: StandaloneOSX
-          compress: true
-          context: cpe - unity
+jobs:
+  build-windows:
+    name: Build Windows
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: true
 
-# Build for several other platforms
-      - unity / build:
-          name: "build-webgl"
-          step - name: "Build WebGL"
-          unity - license - var - name: "UNITY_ENCODED_LICENSE"
-          unity - username - var - name: "UNITY_USERNAME"
-          unity - password - var - name: "UNITY_PASSWORD"
-          executor:
-name: "unity/ubuntu"
-            target_platform: "webgl"
-            editor_version: "2021.3.9f1"
-            resource_class: "large"
-          project - path: "src"
-          build - target: "WebGL"
-          # Since "Compression Format" is set to disabled in Unity,
-          # if we set "compress" to false, we can play the game from
-          # the CircleCI web app by going in the "Artifacts" tab.
-          compress: false
-          context: cpe-unity
-      - unity/build:
-          name: "build-android"
-          step-name: "Build Android"
-          unity-license-var-name: "UNITY_ENCODED_LICENSE"
-          unity-username-var-name: "UNITY_USERNAME"
-          unity-password-var-name: "UNITY_PASSWORD"
-          executor:
-            name: "unity/ubuntu"
-            target_platform: "android"
-            editor_version: "2021.3.2f1"
-            resource_class: "large"
-          project-path: "src"
-          build-target: "Android"
-          context: cpe-unity
-      - unity/build:
-          name: "build-ios"
-          step-name: "Build iOS"
-          unity-license-var-name: "UNITY_ENCODED_LICENSE"
-          unity-username-var-name: "UNITY_USERNAME"
-          unity-password-var-name: "UNITY_PASSWORD"
-          executor:
-            name: "unity/ubuntu"
-            target_platform: "ios"
-            editor_version: "2021.3.2f1"
-            resource_class: "large"
-          project-path: "src"
-          build-target: "iOS"
-          context: cpe-unity
-      - unity/build:
-          name: "build-tvOS"
-          step-name: "Build Apple's tvOS"
-          unity-license-var-name: "UNITY_ENCODED_LICENSE"
-          unity-username-var-name: "UNITY_USERNAME"
-          unity-password-var-name: "UNITY_PASSWORD"
-          executor:
-            name: "unity/windows-2019"
-            size: "large"
-            editor_version: "2021.3.2f1"
-            target_platform: "appletv"
-          project-path: "src"
-          build-target: tvOS
-          compress: true
-          context: cpe-unity
+      - name: Cache Unity Library
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-${{ runner.os }}-${{ hashFiles('Packages/manifest.json', 'Packages/packages-lock.json') }}
+          restore-keys: Library-${{ runner.os }}-
+
+      - name: Build Windows
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+        with:
+          projectPath: .
+          unityVersion: 6000.6.8f1
+          targetPlatform: StandaloneWindows64
+          buildMethod: CIBuild.Build
+          customParameters: -ciBuildTarget StandaloneWindows64 -ciBuildPath build/Windows
+
+      - name: Package Windows
+        run: |
+          cd build/Windows
+          zip -r ../../RexyTheTRex-Windows.zip .
+
+      - name: Upload Windows artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RexyTheTRex-Windows
+          path: RexyTheTRex-Windows.zip
+
+  build-android:
+    name: Build Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Cache Unity Library
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-${{ runner.os }}-android-${{ hashFiles('Packages/manifest.json', 'Packages/packages-lock.json') }}
+          restore-keys: Library-${{ runner.os }}-android-
+
+      - name: Prepare release keystore
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > ${{ github.workspace }}/rexy-release.keystore
+          fi
+
+      - name: Build Android
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+          ANDROID_KEYSTORE_PATH: ${{ github.workspace }}/rexy-release.keystore
+          ANDROID_KEYSTORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+          ANDROID_KEYALIAS_NAME: ${{ secrets.ANDROID_KEYALIAS_NAME }}
+          ANDROID_KEYALIAS_PASS: ${{ secrets.ANDROID_KEYALIAS_PASS }}
+        with:
+          projectPath: .
+          unityVersion: 6000.6.8f1
+          targetPlatform: Android
+          buildMethod: CIBuild.Build
+          customParameters: -ciBuildTarget Android -ciBuildPath build/Android
+
+      - name: Upload Android artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RexyTheTRex-Android
+          path: build/Android/RexyTheTRex.apk
+
+  build-webgl:
+    name: Build WebGL
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Cache Unity Library
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-${{ runner.os }}-webgl-${{ hashFiles('Packages/manifest.json', 'Packages/packages-lock.json') }}
+          restore-keys: Library-${{ runner.os }}-webgl-
+
+      - name: Build WebGL
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+        with:
+          projectPath: .
+          unityVersion: 6000.6.8f1
+          targetPlatform: WebGL
+          buildMethod: CIBuild.Build
+          customParameters: -ciBuildTarget WebGL -ciBuildPath build/WebGL
+
+      - name: Prepare Pages output
+        run: touch build/WebGL/.nojekyll
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/WebGL
+
+  deploy-pages:
+    name: Deploy GitHub Pages
+    needs: build-webgl
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  release:
+    name: Publish release downloads
+    needs:
+      - build-windows
+      - build-android
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download Windows artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: RexyTheTRex-Windows
+
+      - name: Download Android artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: RexyTheTRex-Android
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            RexyTheTRex-Windows.zip
+            RexyTheTRex.apk
