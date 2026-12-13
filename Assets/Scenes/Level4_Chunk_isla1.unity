@@ -1339,6 +1339,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: suelo_selva_basico (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 694233784243882777, guid: 40921d284ab46a74d880cd0fbd3ae3b4, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7088963601848134018, guid: 40921d284ab46a74d880cd0fbd3ae3b4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.510769
@@ -1949,7 +1953,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1278484746}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: suelo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4224,6 +4228,10 @@ PrefabInstance:
     - target: {fileID: 694233784243882777, guid: 40921d284ab46a74d880cd0fbd3ae3b4, type: 3}
       propertyPath: m_Name
       value: suelo_selva_basico
+      objectReference: {fileID: 0}
+    - target: {fileID: 694233784243882777, guid: 40921d284ab46a74d880cd0fbd3ae3b4, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7088963601848134018, guid: 40921d284ab46a74d880cd0fbd3ae3b4, type: 3}
       propertyPath: m_LocalPosition.x

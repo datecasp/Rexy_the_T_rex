@@ -247,7 +247,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TrexController
   walkSpeed: 3
   runSpeed: 6
-  jumpForce: 8
+  jumpForce: 9
   groundCheck: {fileID: 0}
   groundRadius: 0.15
   groundLayer:
@@ -256,3 +256,5 @@ MonoBehaviour:
   runKey: 304
   jumpKey: 32
   attackKey: 102
+  spawnPoint: {fileID: 0}
+  respawnDelay: 1
